@@ -1,23 +1,23 @@
-Welcome to the openbravocom wiki!
+# Welcome to the openbravocom wiki!
 <br>
 <br>
-* English
-* Others
+## * English
+## * Others
 <br>
 <br>
-* Event
-* News
-* Blogs
+## * Event
+## * News
+## * Blogs
 <br>
 <br>
-* Solutions
-* Services
-* Resources
-* Customers
-* Company
-* Contact
+## * Solutions
+## * Services
+## * Resources
+## * Customers
+## * Company
+## * Contact
 <br>
 <br>
-* Countries
-* Localizations
+## * Countries
+## * Localizations
 
